@@ -106,47 +106,6 @@ npm run dev
 
 The frontend will be running on `http://localhost:5173`
 
-## 🎯 Usage Examples
-
-### For Users
-
-1. **Browse Hotels**
-   - Visit `/hotels` to see all available hotels
-   - Use filters to narrow down by location, price, rating, or amenities
-   - Click on a hotel to view detailed information
-
-2. **Book a Hotel**
-   - Select your desired dates and number of guests
-   - Choose additional services (car rental, parking, etc.)
-   - Complete the booking process with payment
-
-3. **Rent a Car**
-   - Browse available cars at `/cars`
-   - Select car type, dates, and location
-   - Complete the rental process
-
-4. **Manage Bookings**
-   - View all your bookings at `/user-orders`
-   - Cancel or modify existing bookings
-   - Track booking status
-
-### For Administrators
-
-1. **Admin Dashboard**
-   - Access admin panel with proper credentials
-   - Manage hotels, cars, and user bookings
-   - View analytics and reports
-
-2. **Hotel Management**
-   - Add new hotels with images and details
-   - Update hotel information and availability
-   - Manage hotel reviews and ratings
-
-3. **Car Management**
-   - Add new cars to the inventory
-   - Update car specifications and pricing
-   - Monitor car availability and bookings
-
 
 ## 🌟 Standout Features
 
@@ -177,22 +136,6 @@ The frontend will be running on `http://localhost:5173`
 - Password hashing with bcrypt
 - Protected routes and middleware
 - Input validation and sanitization
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the ISC License.
-
-## 📞 Support
-
-For support and questions, please contact the development team or create an issue in the repository.
 
 ---
 
