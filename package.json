@@ -1,0 +1,36 @@
+{
+  "name": "hotels-cars-booking",
+  "version": "1.0.0",
+  "description": "A comprehensive full-stack web application for booking hotels and car rentals",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd \"Hotels book Back - Copy\" && npm run dev",
+    "dev:frontend": "cd \"Hotels book front - Copy\" && npm run dev",
+    "install:all": "npm install && cd \"Hotels book Back - Copy\" && npm install && cd \"../Hotels book front - Copy\" && npm install",
+    "build": "cd \"Hotels book front - Copy\" && npm run build",
+    "start": "cd \"Hotels book Back - Copy\" && npm start"
+  },
+  "keywords": [
+    "hotel-booking",
+    "car-rental",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "fullstack"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/hotels-cars-booking.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/hotels-cars-booking/issues"
+  },
+  "homepage": "https://github.com/yourusername/hotels-cars-booking#readme"
+} 
