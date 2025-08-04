@@ -2,24 +2,6 @@
 
 A comprehensive full-stack web application for booking hotels and car rentals. This application provides a modern, user-friendly interface for users to browse, search, and book hotels and cars with integrated payment processing and user management.
 
-## 🏗️ Project Structure
-
-```
-HOTELS&CARS-Bookin/
-├── Hotels book front - Copy/     # React Frontend
-│   ├── src/
-│   │   ├── components/          # Reusable UI components
-│   │   ├── pages/              # Page components
-│   │   └── main.jsx           # Application entry point
-│   └── package.json
-└── Hotels book Back - Copy/     # Node.js Backend
-    ├── routes/                 # API routes
-    ├── models/                 # Database models
-    ├── controllers/            # Business logic
-    ├── middlewares/           # Authentication & validation
-    └── main.js               # Server entry point
-```
-
 ## 🚀 Features
 
 ### Core Functionality
@@ -30,7 +12,7 @@ HOTELS&CARS-Bookin/
 - **Admin Dashboard**: Comprehensive admin panel for managing hotels, cars, and bookings
 - **Search & Filtering**: Advanced search with filters for location, price, rating, and amenities
 - **Responsive Design**: Mobile-friendly interface with modern UI/UX
-
+- 
 ### Advanced Features
 - **Real-time Availability**: Check hotel and car availability in real-time
 - **Payment Integration**: Secure payment processing for bookings
@@ -165,39 +147,6 @@ The frontend will be running on `http://localhost:5173`
    - Update car specifications and pricing
    - Monitor car availability and bookings
 
-## 🔐 API Endpoints
-
-### Authentication
-- `POST /login` - User login
-- `POST /register` - User registration
-- `GET /logout` - User logout
-
-### Hotels
-- `GET /hotels/allHotels` - Get all hotels
-- `GET /hotels/:id` - Get hotel by ID
-- `POST /hotels` - Add new hotel (admin only)
-- `PUT /hotels/:id` - Update hotel (admin only)
-- `DELETE /hotels/:id` - Delete hotel (admin only)
-
-### Cars
-- `GET /car/allCars` - Get all cars
-- `GET /car/:id` - Get car by ID
-- `POST /car` - Add new car (admin only)
-- `PUT /car/:id` - Update car (admin only)
-- `DELETE /car/:id` - Delete car (admin only)
-
-### Bookings
-- `POST /booking/hotel` - Create hotel booking
-- `POST /booking/car` - Create car booking
-- `GET /booking/hotel/byUser/:userId` - Get user's hotel bookings
-- `GET /booking/car/byUser/:userId` - Get user's car bookings
-- `DELETE /booking/hotel/delete/:id` - Cancel hotel booking
-- `DELETE /booking/car/delete/:id` - Cancel car booking
-
-### Users
-- `GET /user/profile` - Get user profile
-- `PUT /user/profile` - Update user profile
-- `GET /user/bookings` - Get user's booking history
 
 ## 🌟 Standout Features
 
